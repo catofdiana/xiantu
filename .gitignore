@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.npm-cache/
+test-output/
+release/
+backups/
+__pycache__/
+青铜钱病害图输出_PSD/
+dev-server*.log
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
